@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420757469860",
+    "project_id": "videoshort-840d8",
+    "storage_bucket": "videoshort-840d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420757469860:android:5e6f5db97535759c444431",
+        "android_client_info": {
+          "package_name": "com.example.baitap_08"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlQkWOaHic5gmdcZ4VBgapse0JmwBfNaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
